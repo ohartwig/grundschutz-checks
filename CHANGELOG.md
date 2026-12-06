@@ -1,3 +1,9 @@
+## [0.3.293](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.292...v0.3.293) (2026-12-06)
+
+### :bug: Fixes
+
+* check requirement IDs against the BSI library at dc44ea4
+
 ## [0.3.292](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.291...v0.3.292) (2026-12-06)
 
 ### :repeat: Chores
