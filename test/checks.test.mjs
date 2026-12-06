@@ -101,7 +101,7 @@ const base = {
   title: "Test checks",
   version: "1",
   "last-modified": "2026-10-12T00:00:00Z",
-  catalog: { path: "control_layer/Grundschutz++/Grundschutz++-resolved_catalog.json", commit: "a12831136f4122a4c43854622180a24f2576a41e" },
+  catalog: { path: "control_layer/Grundschutz++/Grundschutz++-resolved_catalog.json", commit: "dc44ea4fb5815ef84b941a8b5bcc4eaf363daf35" },
   plan: { href: "assessment-plan.json" },
   gitlab: { url: GL, groups: ["acme"] },
   tls: { endpoints: ["good.test", "old.test", "expiring.test", "blind.test", "down.test:8443"] },
