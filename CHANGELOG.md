@@ -1,3 +1,9 @@
+## [0.3.305](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.304...v0.3.305) (2026-12-10)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-worksheets digest to 11bc8f7
+
 ## [0.3.304](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.303...v0.3.304) (2026-12-10)
 
 ### :repeat: Chores
