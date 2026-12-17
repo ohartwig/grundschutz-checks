@@ -1,3 +1,13 @@
+## [0.3.323](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.322...v0.3.323) (2026-12-17)
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao
+
+### :repeat: Chores
+
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.109
+
 ## [0.3.322](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.321...v0.3.322) (2026-12-16)
 
 ### :repeat: Chores
