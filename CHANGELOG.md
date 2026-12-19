@@ -1,3 +1,10 @@
+## [0.3.329](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.328...v0.3.329) (2026-12-19)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-worksheets digest to 3dffc98
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.130
+
 ## [0.3.328](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.327...v0.3.328) (2026-12-18)
 
 ### :repeat: Chores
