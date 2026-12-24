@@ -1,3 +1,13 @@
+## [0.3.340](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.339...v0.3.340) (2026-12-24)
+
+### :repeat: Continuous Integrations
+
+* review merge requests like the sibling projects
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-worksheets digest to c2171d4
+
 ## [0.3.339](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.338...v0.3.339) (2026-12-24)
 
 ### :repeat: Chores
