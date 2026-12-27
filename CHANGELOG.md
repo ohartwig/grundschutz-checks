@@ -1,3 +1,9 @@
+## [0.3.349](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.348...v0.3.349) (2026-12-27)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-worksheets digest to f5f25a5
+
 ## [0.3.348](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.347...v0.3.348) (2026-12-27)
 
 ### :repeat: Chores
