@@ -1,3 +1,10 @@
+## [0.3.357](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.356...v0.3.357) (2026-12-30)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-worksheets digest to 443c2a1
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.5.26
+
 ## [0.3.356](https://github.com/ohartwig/grundschutz-checks/compare/v0.3.355...v0.3.356) (2026-12-30)
 
 ### :repeat: Chores
